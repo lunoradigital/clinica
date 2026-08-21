@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BELORISO — O seu sorriso merece ser cuidado com calma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="./assets/img/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topnav" id="siteHeader">
+  <div class="nav-pill">
+    <a href="#home" class="logo">
+      <img src="./assets/img/logo.png" alt="">
+      BELORISO
+    </a>
+    <nav class="mainnav">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#processo">Processo</a></li>
+        <li><a href="#resultados">Resultados</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <button type="button" class="btn btn-primary contact-trigger">Entrar em contacto</button>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="close-btn" id="closeMenuBtn">✕</button>
+  <a href="#home">Home</a>
+  <a href="#sobre">Sobre</a>
+  <a href="#servicos">Serviços</a>
+  <a href="#processo">Processo</a>
+  <a href="#resultados">Resultados</a>
+  <a href="#contacto">Contacto</a>
+  <button type="button" class="btn btn-onblue contact-trigger">Entrar em contacto</button>
+</div>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-photo"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <span class="eyebrow on-light">Clínica Dentária BeloRiso</span>
+      <h1>O seu <span class="accent">Sorriso<svg viewBox="0 0 160 14" preserveAspectRatio="none"><path d="M2 8C40 2 120 2 158 8" stroke="#1769E0" stroke-width="3" fill="none" stroke-linecap="round"/></svg></span> merece cuidado.</h1>
+      <p>Se há algo que o incomoda nos seus dentes — seja uma dor, um dente em falta ou apenas vontade de voltar a sorrir com confiança — a BeloRiso resolve.</p>
+    </div>
+    <div class="hero-ctas">
+      <button type="button" class="btn btn-primary contact-trigger">Agendar consulta</button>
+      <a href="#servicos" class="btn btn-secondary">Conhecer os tratamentos →</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><b>97,9%</b><span>Taxa de sucesso</span></div>
+      <div class="stat"><b>2.500+</b><span>Pacientes atendidos</span></div>
+      <div class="stat"><b>12+</b><span>Anos de experiência</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- HERO STATS (mobile only, sits right after the hero) -->
+<section class="hero-stats-strip">
+  <div class="hero-stats">
+    <div class="stat"><b>97,9%</b><span>Taxa de sucesso</span></div>
+    <div class="stat"><b>2.500+</b><span>Pacientes atendidos</span></div>
+    <div class="stat"><b>12+</b><span>Anos de experiência</span></div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre" class="about">
+  <div class="wrap about-grid">
+    <div class="about-image-wrap reveal">
+      <div class="about-image">
+        <img src="assets/img/about-raio-x.webp" alt="Espaço da clínica BeloRiso" loading="lazy" decoding="async">
+      </div>
+    </div>
+    <div class="about-content reveal reveal-delay-1">
+      <span class="eyebrow">Sobre a BeloRiso</span>
+      <h2>Uma clínica criada para tornar o cuidado dentário mais simples.</h2>
+      <p>A BeloRiso nasceu para tornar o cuidado oral mais claro e tranquilo. Ouvimos, avaliamos e explicamos cada etapa para que saiba exactamente o que precisa de ser feito. Com tecnologia actualizada, higiene rigorosa e atendimento próximo, cuidamos do seu sorriso com segurança.</p>
+      <p class="highlight">Há mais de uma década a cuidar de famílias em Maputo.</p>
+      <a href="#servicos" class="btn-line">Conhecer os tratamentos →</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos" class="services">
+  <div class="wrap services-inner">
+    <div class="section-head reveal">
+      <span class="eyebrow">Tratamentos</span>
+      <h2>O que gostaria de melhorar no seu sorriso?</h2>
+      <p>Não precisa de saber o nome do tratamento. Diga-nos o que gostaria de mudar ou o que está a incomodá-lo e ajudamos a perceber qual pode ser o melhor caminho.</p>
+    </div>
+    <div class="services-grid" id="servicesGrid"></div>
+    <div class="services-footer">
+      <p>Não sabe qual tratamento precisa? Marque uma avaliação e começamos por perceber o que o seu sorriso precisa.</p>
+      <button type="button" class="btn btn-secondary contact-trigger">Agendar avaliação →</button>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESSO -->
+<section id="processo" class="process">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Saiba o que acontece na sua primeira consulta.</h2>
+    </div>
+    <div class="timeline">
+      <div class="step reveal" style="transition-delay:.05s">
+        <span class="num-dot">01</span>
+        <h3>Marcamos a sua consulta</h3>
+        <p>Escolha o horário que for mais conveniente para si por telefone, WhatsApp ou email.</p>
+      </div>
+      <div class="step reveal" style="transition-delay:.12s">
+        <span class="num-dot">02</span>
+        <h3>Conversamos sobre o que o preocupa</h3>
+        <p>Queremos saber o que está a sentir, o que gostaria de melhorar e o que espera do tratamento.</p>
+      </div>
+      <div class="step reveal" style="transition-delay:.19s">
+        <span class="num-dot">03</span>
+        <h3>Avaliamos o seu sorriso</h3>
+        <p>Fazemos a avaliação necessária para perceber o estado dos seus dentes e gengivas e identificar o que precisa de atenção.</p>
+      </div>
+      <div class="step reveal" style="transition-delay:.26s">
+        <span class="num-dot">04</span>
+        <h3>Explicamos as opções</h3>
+        <p>Depois de percebermos o seu caso, explicamos o que pode ser feito, como funciona e quais são os próximos passos.</p>
+      </div>
+      <div class="step reveal" style="transition-delay:.33s">
+        <span class="num-dot">05</span>
+        <h3>Acompanhamos o tratamento</h3>
+        <p>Se avançar, acompanhamos a evolução do tratamento e orientamos os cuidados necessários ao longo do caminho.</p>
+      </div>
+    </div>
+    <div class="process-footer">
+      <p>Cada pessoa é diferente. Por isso, o tratamento é definido de acordo com aquilo que realmente precisa.</p>
+      <button type="button" class="btn btn-primary contact-trigger">Agendar consulta →</button>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTADOS -->
+<section id="resultados" class="results">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Transformações</span>
+      <h2>Veja o que pode mudar.</h2>
+      <p>Cada sorriso tem uma história diferente. Aqui mostramos alguns dos resultados alcançados com os nossos tratamentos.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="carousel-track" id="carouselTrack"></div>
+    <div class="carousel-controls">
+      <button class="carousel-arrow" id="prevArrow" aria-label="Anterior">←</button>
+      <button class="carousel-arrow" id="nextArrow" aria-label="Próximo">→</button>
+    </div>
+    <p class="carousel-hint">Arraste para ver mais casos →</p>
+  </div>
+</section>
+
+<!-- PROFISSIONAIS -->
+<section id="profissionais" class="team">
+  <div class="wrap">
+    <div class="section-head reveal" style="margin-bottom:60px;">
+      <span class="eyebrow">A nossa equipa</span>
+      <h2>Profissionais preparados para cuidar de si.</h2>
+      <p>Contamos com uma equipa preparada para avaliar diferentes necessidades, explicar cada opção com clareza e acompanhar cada paciente de perto.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-diff reveal">
+        <div class="diff-block reveal" style="transition-delay:.05s">
+          <h3>Profissionais qualificados</h3>
+          <p>Temos uma equipa preparada para diferentes necessidades de saúde oral e para acompanhar cada etapa do tratamento.</p>
+        </div>
+        <div class="diff-block reveal" style="transition-delay:.12s">
+          <h3>Tecnologia que ajuda a cuidar melhor</h3>
+          <p>Utilizamos equipamentos e técnicas actuais para ajudar a avaliar o seu caso e planear o tratamento com mais segurança.</p>
+        </div>
+        <div class="diff-block reveal" style="transition-delay:.19s">
+          <h3>Tratamento pensado para si</h3>
+          <p>Não existe um tratamento igual para todas as pessoas. Primeiro percebemos o seu caso e depois definimos o caminho mais adequado.</p>
+        </div>
+        <div class="team-indicators">
+          <div class="indicator reveal" style="transition-delay:.26s"><b class="count-up" data-target="12" data-suffix="+">0</b><span>Anos de experiência</span></div>
+          <div class="indicator reveal" style="transition-delay:.32s"><b class="count-up" data-target="6" data-suffix="">0</b><span>Áreas de especialidade</span></div>
+        </div>
+        <button type="button" class="btn btn-primary contact-trigger">Conhecer a nossa equipa →</button>
+      </div>
+      <div class="team-photo reveal reveal-delay-1">
+        <img src="assets/img/team-profissionais.webp" alt="Equipa da clínica BeloRiso" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="arc-divider to-blue"><svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,90 C360,0 1080,0 1440,90 L1440,0 L0,0 Z" fill="#FFFFFF"/></svg></div>
+  <div class="wrap reveal">
+    <span class="eyebrow on-light" style="justify-content:center;">Vamos começar</span>
+    <h2>Há algum tempo que pensa em cuidar do seu sorriso?</h2>
+    <p>Não precisa de decidir o tratamento agora. Comece por uma avaliação e descubra o que pode ser feito.</p>
+    <button type="button" class="btn btn-onblue contact-trigger">Agendar avaliação →</button>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="contact">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Contacto</span>
+      <h2>Vamos começar por uma conversa.</h2>
+      <p>Diga-nos o que gostaria de tratar ou melhorar. Pode simplesmente marcar uma consulta e conversar connosco pessoalmente.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>Fale connosco</h3>
+        <div class="info-row">
+          <span class="ic">☎</span>
+          <div><b>Telefone</b><a href="tel:+258841234567">+258 84 123 4567</a></div>
+        </div>
+        <div class="info-row">
+          <span class="ic">💬</span>
+          <div><b>WhatsApp</b><a href="https://wa.me/258841234567" target="_blank" rel="noopener">+258 84 123 4567</a></div>
+        </div>
+        <div class="info-row">
+          <span class="ic">✉</span>
+          <div><b>Email</b><a href="mailto:geral@BeloRisodentaria.co.mz">geral@BeloRisodentaria.co.mz</a></div>
+        </div>
+        <div class="info-row">
+          <span class="ic">📍</span>
+          <div><b>Morada</b><span>Av. Julius Nyerere, Maputo, Moçambique</span></div>
+        </div>
+        <div class="info-row">
+          <span class="ic">🕐</span>
+          <div><b>Horário</b><span>Seg–Sex · 08:00–18:00 &nbsp;·&nbsp; Sáb · 08:00–13:00</span></div>
+        </div>
+      </div>
+      <div class="contact-cta reveal reveal-delay-1">
+        <div class="contact-cta-image">
+          <img src="assets/img/contact us.webp" alt="Recepção da clínica BeloRiso" loading="lazy" decoding="async">
+        </div>
+        <h3>Pronto para falar connosco?</h3>
+        <p>Escolha a forma mais simples para si: ligue, envie uma mensagem pelo WhatsApp ou escreva-nos por email.</p>
+        <div class="contact-main-btn">
+          <button type="button" class="btn btn-onblue contact-trigger">Entrar em contacto</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="logo">
+    <svg viewBox="0 0 26 26" fill="none"><path d="M4 15C6.5 20 10 21 13 21C16 21 19.5 20 22 15" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/><circle cx="8" cy="10" r="1.6" fill="#FFFFFF"/><circle cx="18" cy="10" r="1.6" fill="#FFFFFF"/></svg>
+    BeloRiso
+  </span>
+  <span>© 2026 Clínica Dentária BeloRiso — Maputo, Moçambique</span>
+</footer>
+
+<!-- FLOATING CONTACT -->
+<div class="floating-contact" id="floatingContact">
+  <button class="fab-pill contact-trigger" id="fabBtn" type="button" aria-label="Entrar em contacto">
+    <span class="fab-icon">☎</span>
+    <span class="fab-label">Entrar em contacto</span>
+  </button>
+</div>
+
+<!-- GLOBAL CHANNEL POPUP: shared by every contact-trigger button -->
+<div class="channel-popup" id="globalChannelPopup">
+  <a href="tel:+258841234567">☎ Chamada</a>
+  <a href="https://wa.me/258841234567" target="_blank" rel="noopener">💬 WhatsApp</a>
+  <a href="mailto:geral@BeloRisodentaria.co.mz">✉ Email</a>
+</div>
+
+<!-- CASE MODAL: ver antes/depois em pausa -->
+<div class="case-modal-overlay" id="caseModalOverlay">
+  <div class="case-modal">
+    <button class="case-modal-close" id="caseModalClose" aria-label="Fechar">✕</button>
+    <div class="case-modal-header">
+      <span class="eyebrow" id="caseModalCat"></span>
+      <h3 id="caseModalTitle"></h3>
+    </div>
+    <div class="case-modal-compare">
+      <div class="case-modal-panel">
+        <span class="case-modal-tag">Antes</span>
+        <img id="caseModalBefore" src="" alt="Antes" loading="lazy" decoding="async">
+      </div>
+      <div class="case-modal-panel">
+        <span class="case-modal-tag">Depois</span>
+        <img id="caseModalAfter" src="" alt="Depois" loading="lazy" decoding="async">
+      </div>
+    </div>
+    <button type="button" class="btn btn-primary case-modal-cta contact-trigger">Agendar avaliação</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
